@@ -3,6 +3,11 @@
 **CardioXplainAI** is an interpretable deep learning framework for ECG-based cardiac abnormality recognition. It combines a **Temporal Convolutional Network (TCN)** and **Bidirectional Gated Recurrent Unit (Bi-GRU)** with **Adaptive Attention Fusion** and explainability using **Grad-CAM** and **Attention-based Saliency Visualization**.
 
 The framework is designed for automated ECG heartbeat classification using benchmark ECG datasets such as the **MIT-BIH Arrhythmia Database**. It supports patient-independent evaluation, class imbalance handling, explainable AI (XAI), and publication-ready result generation.
+# CardioXplainAI
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20993196.svg)](https://doi.org/10.5281/zenodo.20993196)
+
+**CardioXplainAI** is an interpretable deep learning framework for ECG-based cardiac abnormality recognition...
 
 ---
 
@@ -448,3 +453,4 @@ For issues, feature requests, or collaborations, please open a GitHub Issue or c
 
 **CardioXplainAI**  
 **Explainable Deep Learning Framework for Intelligent ECG-Based Cardiac Abnormality Recognition**
+---
